@@ -1,0 +1,20 @@
+version: 1
+
+site:
+  title: Manual de Herramientas Java — UNRN Andina
+  template: book-theme
+
+project:
+  github: https://github.com/INGCOM-UNRN-PII/manual-herramientas-java
+  title: Manual de Herramientas Java
+  subtitle: Documentación de herramientas y satélites Java del ecosistema (Programación II / UNRN)
+  authors:
+    - name: Cátedra de Programación II — UNRN Andina
+      affiliations:
+        - unrn
+  affiliations:
+    - id: unrn
+      name: Universidad Nacional de Río Negro
+      ror: 048zgak80
+  toc:
+    - file: index.md
